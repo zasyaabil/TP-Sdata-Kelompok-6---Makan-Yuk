@@ -1,0 +1,24 @@
+1203
+Ayam Goreng
+18000
+0
+1302
+Es Cincau
+12000
+16
+1303
+Es Jeruk
+9000
+5
+1301
+Es Teh
+7000
+18
+1202
+Kwetiau
+20000
+13
+1201
+Nasi Goreng
+23000
+5
